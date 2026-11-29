@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-29T18:05:55.749Z",
+  "generatedAt": "2026-11-29T18:59:09.830Z",
   "repository": "edorapsoficial-alt/acb-card-assets",
   "branch": "main",
   "publishDir": "cards",
@@ -1619,7 +1619,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956682_hclba",
+          "id": "tab_1795975380098_182as",
           "name": "Dragon Scan",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -1629,7 +1629,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956682_3dhxq",
+          "id": "bab_1795975380098_vxq44",
           "name": "Dragon Soul",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -1639,16 +1639,16 @@
       ],
       "flavorText": "“Holographic synchronization confirmed. KaibaCorp orbital satellites grant unrestricted battlefield dominance.”",
       "setNumber": "SET: YU_GI_OH_ 01",
-      "gmNotes": "{\"id\":\"acb_card_22\",\"stableId\":\"0022\",\"name\":\"Kaibacorp Access, Support Card\",\"hp\":1000,\"atk\":500,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0022.png?v=e405b76140\"}",
+      "gmNotes": "{\"id\":\"acb_card_22\",\"stableId\":\"0022\",\"name\":\"Kaibacorp Access, Support Card\",\"hp\":1000,\"atk\":500,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0022.png?v=5d9a632554\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0022.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0022.png?v=e405b76140",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0022.png?v=e405b76140",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0022.png?v=e405b76140",
-      "version": 1,
-      "fileHash": "e405b76140bbd6b417ae40bcf967995d300656b36e60f6ff47557879e7cbd0cf",
-      "gitBlobSha": "a01ec5a89ce1cd7b138324c935a3a6d457e01175",
-      "cardContentHash": "3d19cab98251081fc2af099128686c1c008698abee7bc4eca07342407d6fe895",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0022.png?v=5d9a632554",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0022.png?v=5d9a632554",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0022.png?v=5d9a632554",
+      "version": 2,
+      "fileHash": "5d9a6325547c0644c8dfeeee83d7e3639e602bfa277d3159da8af9f28c49831a",
+      "gitBlobSha": "a895d829488374fba9a7041130dfb9e41715b085",
+      "cardContentHash": "959a948b6ca6896793c5f40251f69a624e0124e9592f7a77440b99b3b6c322e6",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Yu-Gi-Oh!",
@@ -1661,7 +1661,7 @@
         "cardIdInDeck": 121,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:11.105Z"
+      "updatedAt": "2026-11-29T18:58:48.068Z"
     },
     {
       "stableId": "0023",
@@ -1835,7 +1835,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956682_7vr07",
+          "id": "tab_1795975380098_hmsax",
           "name": "Shared Soul",
           "trigger": "ATTACK",
           "phase": "TOURNAMENT",
@@ -1845,7 +1845,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956682_o6sxl",
+          "id": "bab_1795975380098_7q7gn",
           "name": "Millennium Tools",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -1855,16 +1855,16 @@
       ],
       "flavorText": "“The Millennium Rod bends the wills of mortals, turning trusted companions into relentless instruments of doom.”",
       "setNumber": "SET: YU_GI_OH_ 01",
-      "gmNotes": "{\"id\":\"acb_card_25\",\"stableId\":\"0025\",\"name\":\"Millennium Scepter, Support Card\",\"hp\":500,\"atk\":0,\"ev\":1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0025.png?v=a6bc826ba6\"}",
+      "gmNotes": "{\"id\":\"acb_card_25\",\"stableId\":\"0025\",\"name\":\"Millennium Scepter, Support Card\",\"hp\":500,\"atk\":0,\"ev\":1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0025.png?v=ebcf731f45\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0025.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0025.png?v=a6bc826ba6",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0025.png?v=a6bc826ba6",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0025.png?v=a6bc826ba6",
-      "version": 1,
-      "fileHash": "a6bc826ba60d0e9c852e4b8d14f851ef1892c1a2dd975960f15e746992a2eca0",
-      "gitBlobSha": "f0d79fdba9f914fb5db8167f10ccf176b0397dfb",
-      "cardContentHash": "96cbda300f321a14a93c1dbd9a6ee1aebb9e04659e74f2f626651f47be651725",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0025.png?v=ebcf731f45",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0025.png?v=ebcf731f45",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0025.png?v=ebcf731f45",
+      "version": 2,
+      "fileHash": "ebcf731f4507e15c1f149b95b30a32260f82e48dc2b2fecb4e943217dba1273a",
+      "gitBlobSha": "8dbc5a3b557221ea9fc7845dd2d292f4b09c8f45",
+      "cardContentHash": "e1463ab44f8f446f2a22d8c45763e506d9a20f2a728d8d801b29065aeafc5cfa",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Yu-Gi-Oh!",
@@ -1877,7 +1877,7 @@
         "cardIdInDeck": 124,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:13.093Z"
+      "updatedAt": "2026-11-29T18:58:49.456Z"
     },
     {
       "stableId": "0026",
@@ -3680,7 +3680,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956692_6imcc",
+          "id": "tab_1795975380106_q2j6v",
           "name": "Fire Will",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -3690,7 +3690,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956692_il0pb",
+          "id": "bab_1795975380106_c3t18",
           "name": "Fire Step",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -3700,16 +3700,16 @@
       ],
       "flavorText": "“Tireless sprints along the riverbank and metal tire drags forge the explosive aura required to unleash blazing hissatsu techniques.”",
       "setNumber": "SET: INAZUMA_EL 01",
-      "gmNotes": "{\"id\":\"acb_card_49\",\"stableId\":\"0049\",\"name\":\"Aura Farming, Support Card\",\"hp\":0,\"atk\":0,\"ev\":1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0049.png?v=23889b636e\"}",
+      "gmNotes": "{\"id\":\"acb_card_49\",\"stableId\":\"0049\",\"name\":\"Aura Farming, Support Card\",\"hp\":0,\"atk\":0,\"ev\":1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0049.png?v=5e846cf6b1\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0049.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0049.png?v=23889b636e",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0049.png?v=23889b636e",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0049.png?v=23889b636e",
-      "version": 1,
-      "fileHash": "23889b636ed47dc0d987b331abd602972db8b1f9dec189fc85e29fed2aea7012",
-      "gitBlobSha": "3a9de12d78c41e23f479958682ffd33b2052d4f6",
-      "cardContentHash": "893e7759dc352029cb2bc522c37d4b524ef7457b55811f0bd287c4683cdf3ee4",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0049.png?v=5e846cf6b1",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0049.png?v=5e846cf6b1",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0049.png?v=5e846cf6b1",
+      "version": 2,
+      "fileHash": "5e846cf6b12df2e4a83c03f486267ffa5c3e210f5dfafee629abaf4e5f27f550",
+      "gitBlobSha": "b03c7eaf2c8e7fa10545226c9c25972540a13237",
+      "cardContentHash": "fe01dabfab3aa344739f0fa8ae54d627db2d07392375c80ace75d3f0d20cadd8",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Inazuma Eleven",
@@ -3722,7 +3722,7 @@
         "cardIdInDeck": 122,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:21.864Z"
+      "updatedAt": "2026-11-29T18:58:51.712Z"
     },
     {
       "stableId": "0050",
@@ -3752,7 +3752,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956692_ioagq",
+          "id": "tab_1795975380106_s71wr",
           "name": "Cool Cooling",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -3762,7 +3762,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956692_1bfkc",
+          "id": "bab_1795975380106_152ir",
           "name": "Changing Ego",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -3772,16 +3772,16 @@
       ],
       "flavorText": "“A comforting relic woven with fraternal warmth, bridging the tender heart of Shirou with the ferocious spirit of Atsuya.”",
       "setNumber": "SET: INAZUMA_EL 01",
-      "gmNotes": "{\"id\":\"acb_card_50\",\"stableId\":\"0050\",\"name\":\"Fubuki's Scarf, Support Card\",\"hp\":0,\"atk\":0,\"ev\":1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0050.png?v=b68d83fa17\"}",
+      "gmNotes": "{\"id\":\"acb_card_50\",\"stableId\":\"0050\",\"name\":\"Fubuki's Scarf, Support Card\",\"hp\":0,\"atk\":0,\"ev\":1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0050.png?v=ce8759a520\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0050.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0050.png?v=b68d83fa17",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0050.png?v=b68d83fa17",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0050.png?v=b68d83fa17",
-      "version": 1,
-      "fileHash": "b68d83fa17e81611420173bb269fea14e99ce605f2574e177d568997910955a7",
-      "gitBlobSha": "7c67a2e075d7f84902679fd2122aa233eb58d26b",
-      "cardContentHash": "b23cd0d0ede12c3818b11acc1589729a8668fdfa282206fc802d32f81d6975e2",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0050.png?v=ce8759a520",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0050.png?v=ce8759a520",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0050.png?v=ce8759a520",
+      "version": 2,
+      "fileHash": "ce8759a520392c5466a89306cb5f4d8871ea68d0d7a4a05dde22450cc42ab42e",
+      "gitBlobSha": "902fbcdf35a5b4158c5db5073c2af85a81bef3f9",
+      "cardContentHash": "cea4bed18afae311b412680e7844930a1796258db3816171f16ef01e699257bb",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Inazuma Eleven",
@@ -3794,7 +3794,7 @@
         "cardIdInDeck": 123,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:21.993Z"
+      "updatedAt": "2026-11-29T18:58:53.144Z"
     },
     {
       "stableId": "0051",
@@ -3824,7 +3824,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956692_4q2lj",
+          "id": "tab_1795975380106_obddu",
           "name": "Command",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -3834,7 +3834,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956692_ox766",
+          "id": "bab_1795975380106_e3k9g",
           "name": "Captain Aura",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -3844,16 +3844,16 @@
       ],
       "flavorText": "“Tinted tactical lenses that eliminate peripheral distractions, revealing hidden passing lanes invisible to ordinary eyes.”",
       "setNumber": "SET: INAZUMA_EL 01",
-      "gmNotes": "{\"id\":\"acb_card_51\",\"stableId\":\"0051\",\"name\":\"Commander's Goggles, Support Card\",\"hp\":400,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0051.png?v=b8c399fadb\"}",
+      "gmNotes": "{\"id\":\"acb_card_51\",\"stableId\":\"0051\",\"name\":\"Commander's Goggles, Support Card\",\"hp\":400,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0051.png?v=f407083a62\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0051.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0051.png?v=b8c399fadb",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0051.png?v=b8c399fadb",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0051.png?v=b8c399fadb",
-      "version": 1,
-      "fileHash": "b8c399fadb4efc25a50f454be7b9e322bae1f15e6a2ea3c40b93f3b7b1868a7f",
-      "gitBlobSha": "cfcf4904c96158f930bc927619cdefc409c2bfce",
-      "cardContentHash": "5ceeb790b8afaf5a860bf0409486f6ab1ec2818bbfd1c0125a52626e9d355dc7",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0051.png?v=f407083a62",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0051.png?v=f407083a62",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0051.png?v=f407083a62",
+      "version": 2,
+      "fileHash": "f407083a62337aeb39c13d0261d827c8d8a68bd096bff9c02d9dba4e5432dd65",
+      "gitBlobSha": "2e450f4ac3eafd6ce44d3dce414487584b12d7ed",
+      "cardContentHash": "017552414245c87c66b7f698e66842a076813e1024a9c9eef868684e8e3b1bf1",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Inazuma Eleven",
@@ -3866,7 +3866,7 @@
         "cardIdInDeck": 124,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:22.147Z"
+      "updatedAt": "2026-11-29T18:58:54.699Z"
     },
     {
       "stableId": "0052",
@@ -5521,7 +5521,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956696_vdf35",
+          "id": "tab_1795975380108_nn9wl",
           "name": "Santoryu",
           "trigger": "ATTACK",
           "phase": "TOURNAMENT",
@@ -5531,7 +5531,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956696_dqp5y",
+          "id": "bab_1795975380108_kqoi7",
           "name": "Santoryu",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -5541,16 +5541,16 @@
       ],
       "flavorText": "“Masterwork scabbards crafted to house renowned meito blades, waiting for the instant of an unstoppable iaido draw.”",
       "setNumber": "SET: ONE_PIECE 01",
-      "gmNotes": "{\"id\":\"acb_card_73\",\"stableId\":\"0073\",\"name\":\"Katana Sheath, Support Card\",\"hp\":-500,\"atk\":800,\"ev\":-1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0073.png?v=b5837525af\"}",
+      "gmNotes": "{\"id\":\"acb_card_73\",\"stableId\":\"0073\",\"name\":\"Katana Sheath, Support Card\",\"hp\":-500,\"atk\":800,\"ev\":-1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0073.png?v=e7c1b2a0fb\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0073.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0073.png?v=b5837525af",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0073.png?v=b5837525af",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0073.png?v=b5837525af",
-      "version": 1,
-      "fileHash": "b5837525af9d64794a021f480c7f9f5f7f3f7676a07842c5d8dfcb7e00643765",
-      "gitBlobSha": "bf475985d346543b9114e74d955286f631542027",
-      "cardContentHash": "3f883e948e0cff0118d5ba27ab4998b546834727ccc63ca322c1080da673a26e",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0073.png?v=e7c1b2a0fb",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0073.png?v=e7c1b2a0fb",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0073.png?v=e7c1b2a0fb",
+      "version": 2,
+      "fileHash": "e7c1b2a0fb07d779ae383aa43e13e5900839d34f8c57b9c1c54a480f6ecd91ad",
+      "gitBlobSha": "894616cc8ff024770b968fb3acfcc360d6b248b9",
+      "cardContentHash": "3f05702291184b440f6d6480b1197cf39a497cb23fe90db301b916ec6a47f064",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "One Piece",
@@ -5563,7 +5563,7 @@
         "cardIdInDeck": 121,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:30.069Z"
+      "updatedAt": "2026-11-29T18:58:56.473Z"
     },
     {
       "stableId": "0074",
@@ -7437,7 +7437,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956699_xgz1q",
+          "id": "tab_1795975380111_9h8kh",
           "name": "Dark Pact",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -7447,7 +7447,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956699_cvbgw",
+          "id": "bab_1795975380111_d2hso",
           "name": "Skill Grant",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -7457,16 +7457,16 @@
       ],
       "flavorText": "“When a True Demon Lord awakens, the Harvest Festival bestows divine evolutionary gifts across the soul corridor, blessing loyal retainers with transcendent power.”",
       "setNumber": "SET: SLIME_TENS 01",
-      "gmNotes": "{\"id\":\"acb_card_98\",\"stableId\":\"0098\",\"name\":\"Demon Lord's Blessing, Support Card\",\"hp\":300,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0098.png?v=92c37e72d1\"}",
+      "gmNotes": "{\"id\":\"acb_card_98\",\"stableId\":\"0098\",\"name\":\"Demon Lord's Blessing, Support Card\",\"hp\":300,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0098.png?v=ac854f07d0\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0098.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0098.png?v=92c37e72d1",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0098.png?v=92c37e72d1",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0098.png?v=92c37e72d1",
-      "version": 1,
-      "fileHash": "92c37e72d18ddc144cb7bc22bc6e027a5ae49b5fbd0d0075bec1a6b1bb583e13",
-      "gitBlobSha": "876b1c97193bd83b27d7b9435843b1b56344bcdb",
-      "cardContentHash": "de2cb75bb434bd2e1475b429e25c376b2e44ffa1e105bd01c2372741b4beb853",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0098.png?v=ac854f07d0",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0098.png?v=ac854f07d0",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0098.png?v=ac854f07d0",
+      "version": 2,
+      "fileHash": "ac854f07d08178b1f47f4ab1261cdd691e2e24be1761601525c9bdd38d4f6498",
+      "gitBlobSha": "5ba63b6353c8ccc470e0b9ca7fcfd7f108becbb7",
+      "cardContentHash": "6ed6872cf4f5efad53a36491a1ac756a4b1e91f41e2cb89e1b34802d01fdc3d8",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Slime Tensei",
@@ -7479,7 +7479,7 @@
         "cardIdInDeck": 121,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:38.253Z"
+      "updatedAt": "2026-11-29T18:58:57.951Z"
     },
     {
       "stableId": "0099",
@@ -9596,7 +9596,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956704_76j1f",
+          "id": "tab_1795975380114_ec2ew",
           "name": "Otherworldly Tech",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -9606,7 +9606,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956704_qq7hz",
+          "id": "bab_1795975380114_7p543",
           "name": "Digital Calculation",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -9616,16 +9616,16 @@
       ],
       "flavorText": "“A relic from another world. On this glowing screen, four characters conquered every high score: 『 』.”",
       "setNumber": "SET: NO_GAME_NO 01",
-      "gmNotes": "{\"id\":\"acb_card_126\",\"stableId\":\"0126\",\"name\":\"Shiro's Smartphone, Support Card\",\"hp\":300,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0126.png?v=4cc8afe1f2\"}",
+      "gmNotes": "{\"id\":\"acb_card_126\",\"stableId\":\"0126\",\"name\":\"Shiro's Smartphone, Support Card\",\"hp\":300,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0126.png?v=7bb7a8bf64\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0126.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0126.png?v=4cc8afe1f2",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0126.png?v=4cc8afe1f2",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0126.png?v=4cc8afe1f2",
-      "version": 1,
-      "fileHash": "4cc8afe1f2aafab6ce2cc7c77a586c4fb6c5c59826c6c4b51524e6ac703e1e24",
-      "gitBlobSha": "c182d0976009fb5e2af104f5848230828c969c82",
-      "cardContentHash": "a2a584cff9cbfde93e18447e290216b73c3343b879188595830d696ea7be2d22",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0126.png?v=7bb7a8bf64",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0126.png?v=7bb7a8bf64",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0126.png?v=7bb7a8bf64",
+      "version": 2,
+      "fileHash": "7bb7a8bf6467046e7c3369e4751ef55982975444b6a4ae01b4d182175f10e0fc",
+      "gitBlobSha": "55e03a044bd10c95b6a8d8f86daf2b277232756f",
+      "cardContentHash": "d18b01be0c5f2fcf356322763940dd4995dd91f4b8ecfeedb604fa6308e4c8d5",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "No Game No Life",
@@ -9638,7 +9638,7 @@
         "cardIdInDeck": 124,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:46.793Z"
+      "updatedAt": "2026-11-29T18:58:59.571Z"
     },
     {
       "stableId": "0127",
@@ -11037,7 +11037,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956707_30ui8",
+          "id": "tab_1795975380117_hrhkv",
           "name": "Reality Marble Seed",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -11047,7 +11047,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956707_zn5lc",
+          "id": "bab_1795975380117_jvv66",
           "name": "Dynamis",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -11057,16 +11057,16 @@
       ],
       "flavorText": "“Divine bulls trampling through thunderclouds, pulling the sacred war chariot across the sky with lightning crackling from its iron wheels.”",
       "setNumber": "SET: FATE___ZER 01",
-      "gmNotes": "{\"id\":\"acb_card_146\",\"stableId\":\"0146\",\"name\":\"Gordius Wheel, Support Card\",\"hp\":0,\"atk\":100,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0146.png?v=da0ddb10d6\"}",
+      "gmNotes": "{\"id\":\"acb_card_146\",\"stableId\":\"0146\",\"name\":\"Gordius Wheel, Support Card\",\"hp\":0,\"atk\":100,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0146.png?v=6ad1be8b7c\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0146.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0146.png?v=da0ddb10d6",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0146.png?v=da0ddb10d6",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0146.png?v=da0ddb10d6",
-      "version": 1,
-      "fileHash": "da0ddb10d65b2782b2f5d0d495198f6c91c0b98d25910b93283372e05f6367c4",
-      "gitBlobSha": "0210e3b898c037b9da215892aa941ec3b3446a75",
-      "cardContentHash": "fc628a5b0e720539a102ff0db022529665e9549e5d56f7f1868c7806f2f2192c",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0146.png?v=6ad1be8b7c",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0146.png?v=6ad1be8b7c",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0146.png?v=6ad1be8b7c",
+      "version": 2,
+      "fileHash": "6ad1be8b7cdc93f55fee7f583bc7fa465421ea2fa793c218ab35739a50428b2e",
+      "gitBlobSha": "a2cd63eb0259cf4701946536e690f18275d7cd5c",
+      "cardContentHash": "c0c1b141c85feac29a3f317bc75f420dc18363f66ea6f8c0ff29ab91fc9ade17",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Fate / Zero",
@@ -11079,7 +11079,7 @@
         "cardIdInDeck": 119,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:55.479Z"
+      "updatedAt": "2026-11-29T18:59:01.348Z"
     },
     {
       "stableId": "0147",
@@ -12981,7 +12981,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956712_vojyw",
+          "id": "tab_1795975380120_tthsc",
           "name": "Basic Rigging",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -12991,7 +12991,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956712_e29le",
+          "id": "bab_1795975380120_17oxq",
           "name": "Mobility Assist",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -13001,16 +13001,16 @@
       ],
       "flavorText": "“A revolutionary miniature exoskeleton that turns mortal flesh into supercharged muscle, paving the way for the next generation of Knight Runners.”",
       "setNumber": "SET: KNIGHTS___ 01",
-      "gmNotes": "{\"id\":\"acb_card_173\",\"stableId\":\"0173\",\"name\":\"Silhouette Gear, Support Card\",\"hp\":200,\"atk\":200,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0173.png?v=0ba5d5b6b9\"}",
+      "gmNotes": "{\"id\":\"acb_card_173\",\"stableId\":\"0173\",\"name\":\"Silhouette Gear, Support Card\",\"hp\":200,\"atk\":200,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0173.png?v=8eaab8509b\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0173.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0173.png?v=0ba5d5b6b9",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0173.png?v=0ba5d5b6b9",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0173.png?v=0ba5d5b6b9",
-      "version": 1,
-      "fileHash": "0ba5d5b6b90bb367c5a278600b65e0c339d6ff03db461c30ddfe13c8d65d555c",
-      "gitBlobSha": "a2592a9040c5d01bb025736de34c765d474dbeb2",
-      "cardContentHash": "27f32e4ddb3d5723126b78baf859310419e3befc49c1551f37c17c24afc540db",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0173.png?v=8eaab8509b",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0173.png?v=8eaab8509b",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0173.png?v=8eaab8509b",
+      "version": 2,
+      "fileHash": "8eaab8509b7b989cf1160e241949274a2953fb38736471ce575c971d3966048f",
+      "gitBlobSha": "c21dc4834ec9364952bc0be6cd87a7b78e344b81",
+      "cardContentHash": "394226cf3058cd99ae5718674daadce92cc95853213933bff60f87d080bb5273",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Knights & Magic",
@@ -13023,7 +13023,7 @@
         "cardIdInDeck": 121,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:14:08.135Z"
+      "updatedAt": "2026-11-29T18:59:02.849Z"
     },
     {
       "stableId": "0174",
@@ -13053,7 +13053,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956712_xyojb",
+          "id": "tab_1795975380120_m1bxh",
           "name": "Cavalry Charge",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -13063,7 +13063,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956712_6gzv4",
+          "id": "bab_1795975380120_7ycjw",
           "name": "Trample",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -13073,16 +13073,16 @@
       ],
       "flavorText": "“Condensing explosive combustion spells into rapid-fire kinetic slugs. A single marksman can now puncture heavy steel plating from leagues away.”",
       "setNumber": "SET: KNIGHTS___ 01",
-      "gmNotes": "{\"id\":\"acb_card_174\",\"stableId\":\"0174\",\"name\":\"Magical Musket, Support Card\",\"hp\":0,\"atk\":500,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0174.png?v=bd5160a263\"}",
+      "gmNotes": "{\"id\":\"acb_card_174\",\"stableId\":\"0174\",\"name\":\"Magical Musket, Support Card\",\"hp\":0,\"atk\":500,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0174.png?v=8bfc82270a\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0174.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0174.png?v=bd5160a263",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0174.png?v=bd5160a263",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0174.png?v=bd5160a263",
-      "version": 1,
-      "fileHash": "bd5160a263ab025b4fa14e7c379088e2bf8a7dc7469eae83a347f8e2f47c027d",
-      "gitBlobSha": "6b8cd3462be66e1670af97f4cf30197366fe939a",
-      "cardContentHash": "c2fceb6d8e8ea037047dd43d32adeba2647e6bdaf585f318a8e0779d74d3c70d",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0174.png?v=8bfc82270a",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0174.png?v=8bfc82270a",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0174.png?v=8bfc82270a",
+      "version": 2,
+      "fileHash": "8bfc82270a627bd33f151388cd89238d803bcf53f19d50b9769e15c5484d5706",
+      "gitBlobSha": "2c5528ee5f60b48a718ad2c0fba8334a73c68143",
+      "cardContentHash": "357b0cc019354366e058b6198f68ef9b66c7db8678f0114ed11cf8a84c782452",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Knights & Magic",
@@ -13095,7 +13095,7 @@
         "cardIdInDeck": 122,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:14:08.228Z"
+      "updatedAt": "2026-11-29T18:59:03.899Z"
     },
     {
       "stableId": "0175",
@@ -13125,7 +13125,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956712_er34n",
+          "id": "tab_1795975380120_d1j6q",
           "name": "Weapon Mastery",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -13135,7 +13135,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956712_c3zsi",
+          "id": "bab_1795975380120_3pc57",
           "name": "Blade Flurry",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -13145,16 +13145,16 @@
       ],
       "flavorText": "“Splitting control between propulsion and artillery through twin-cockpit synergy. When fraternal harmony guides the machine, its efficiency doubles.”",
       "setNumber": "SET: KNIGHTS___ 01",
-      "gmNotes": "{\"id\":\"acb_card_175\",\"stableId\":\"0175\",\"name\":\"Twin Pilots, Support Card\",\"hp\":0,\"atk\":600,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0175.png?v=198a804a04\"}",
+      "gmNotes": "{\"id\":\"acb_card_175\",\"stableId\":\"0175\",\"name\":\"Twin Pilots, Support Card\",\"hp\":0,\"atk\":600,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0175.png?v=0c636a6931\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0175.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0175.png?v=198a804a04",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0175.png?v=198a804a04",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0175.png?v=198a804a04",
-      "version": 1,
-      "fileHash": "198a804a0426465d159a69922af1ca71c73ea8a65d3f3fbb7126603568a1db78",
-      "gitBlobSha": "e3f5b380774314e6cb3984823c2814b2da3575e3",
-      "cardContentHash": "0d26e1bbd306f5a6fcf1e66f7cc389e9581aa27dc4aaa0a25006cf1222e4b75c",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0175.png?v=0c636a6931",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0175.png?v=0c636a6931",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0175.png?v=0c636a6931",
+      "version": 2,
+      "fileHash": "0c636a6931369571d0ac9c45473730cd5388025e9a5093f1ead5ab9fa7003e88",
+      "gitBlobSha": "ebe5091379cd712d30c78be96d8a42347ef8c7ee",
+      "cardContentHash": "8cedc82b8db29fb1e39903088824fabf8d6235e2d9101873fe5fbb6cbda2dec9",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Knights & Magic",
@@ -13167,7 +13167,7 @@
         "cardIdInDeck": 123,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:14:10.547Z"
+      "updatedAt": "2026-11-29T18:59:04.788Z"
     },
     {
       "stableId": "0176",
@@ -13197,7 +13197,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956712_rwjrz",
+          "id": "tab_1795975380120_tp50b",
           "name": "Heavy Plating",
           "trigger": "DEFEND",
           "phase": "TOURNAMENT",
@@ -13207,7 +13207,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956712_0ygjo",
+          "id": "bab_1795975380120_1t0r7",
           "name": "Phalanx",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -13217,16 +13217,16 @@
       ],
       "flavorText": "“A colossal wall of reinforced alloy and warding hexes. Under its sheltering shadow, entire squadrons weather the fury of cannonfire unscathed.”",
       "setNumber": "SET: KNIGHTS___ 01",
-      "gmNotes": "{\"id\":\"acb_card_176\",\"stableId\":\"0176\",\"name\":\"Ardi's Tower Shield, Support Card\",\"hp\":800,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0176.png?v=d7238ba2e4\"}",
+      "gmNotes": "{\"id\":\"acb_card_176\",\"stableId\":\"0176\",\"name\":\"Ardi's Tower Shield, Support Card\",\"hp\":800,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0176.png?v=33a1925ebd\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0176.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0176.png?v=d7238ba2e4",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0176.png?v=d7238ba2e4",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0176.png?v=d7238ba2e4",
-      "version": 1,
-      "fileHash": "d7238ba2e43efbb8e72180eea2a48e70aac07319b3071821e1636fb70c5ecd1f",
-      "gitBlobSha": "c88f85462fd206de832dd43b257c72923086a6ca",
-      "cardContentHash": "7328de71c701b02aa0c26f5efd28c09a87e4abafd8bfe47d63176739f1edafda",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0176.png?v=33a1925ebd",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0176.png?v=33a1925ebd",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0176.png?v=33a1925ebd",
+      "version": 2,
+      "fileHash": "33a1925ebd9db7bdb47cc15361c170757d7c9d7af21698b76259c5e83abc26e4",
+      "gitBlobSha": "ffea1e07118af7aeb65299bee14d445767e8f825",
+      "cardContentHash": "472eae7b028077b05fee221aa52f350a37ebf52d50b2ff96ddaee6abe23fabf1",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Knights & Magic",
@@ -13239,7 +13239,7 @@
         "cardIdInDeck": 124,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:14:10.040Z"
+      "updatedAt": "2026-11-29T18:59:06.535Z"
     },
     {
       "stableId": "0177",
@@ -14977,7 +14977,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956717_1dcda",
+          "id": "tab_1795975380123_vu2uc",
           "name": "Avenger's Investigation",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -14987,7 +14987,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956717_zo41z",
+          "id": "bab_1795975380123_2k0ge",
           "name": "Do a Vow",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -14997,16 +14997,16 @@
       ],
       "flavorText": "“A dagger of nen wrapped around the target’s heart. Obey the terms of the vow, or the blade pierces your life in an instant.”",
       "setNumber": "SET: HUNTER_X_H 01",
-      "gmNotes": "{\"id\":\"acb_card_199\",\"stableId\":\"0199\",\"name\":\"Judgment Chain, Support Card\",\"hp\":500,\"atk\":300,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0199.png?v=1246479460\"}",
+      "gmNotes": "{\"id\":\"acb_card_199\",\"stableId\":\"0199\",\"name\":\"Judgment Chain, Support Card\",\"hp\":500,\"atk\":300,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0199.png?v=b7a7820814\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0199.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0199.png?v=1246479460",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0199.png?v=1246479460",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0199.png?v=1246479460",
-      "version": 1,
-      "fileHash": "12464794600cb4934f56914c3a941ccc79e01184e068107002aa5ef48f7b3f10",
-      "gitBlobSha": "dd809e3d7353225d9d0699857c5ab591bebcbab5",
-      "cardContentHash": "cd1f337a1a2d03f398776828f9e2afe31a85e31fc1a59614273448e7100bcb1b",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0199.png?v=b7a7820814",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0199.png?v=b7a7820814",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0199.png?v=b7a7820814",
+      "version": 2,
+      "fileHash": "b7a782081434f914cd0dfeea0a6727dc3fa4f3098933de533bf41f3ce0567841",
+      "gitBlobSha": "eea0f8aa6331f55507104722153f3de15ad54502",
+      "cardContentHash": "f3f9ad8d8af97b5da5b5451d10ca00898879f4d7dafa5b4f7b9714d59081a9c6",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Hunter x Hunter",
@@ -15019,7 +15019,7 @@
         "cardIdInDeck": 124,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:14:18.184Z"
+      "updatedAt": "2026-11-29T18:59:08.314Z"
     },
     {
       "stableId": "0200",
@@ -15049,7 +15049,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956717_p9acd",
+          "id": "tab_1795975380123_cybu6",
           "name": "Emergency Supplies",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -15059,7 +15059,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956717_zij7l",
+          "id": "bab_1795975380123_bftte",
           "name": "Doctor's Toolkit",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -15069,16 +15069,16 @@
       ],
       "flavorText": "“Packed with scalpel kits, antidote vials, and first-aid supplies. In the heat of deadly combat, a quick suture can mean the difference between life and death.”",
       "setNumber": "SET: HUNTER_X_H 01",
-      "gmNotes": "{\"id\":\"acb_card_200\",\"stableId\":\"0200\",\"name\":\"Medical Bag, Support Card\",\"hp\":700,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0200.png?v=6be00a6564\"}",
+      "gmNotes": "{\"id\":\"acb_card_200\",\"stableId\":\"0200\",\"name\":\"Medical Bag, Support Card\",\"hp\":700,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0200.png?v=fd3640105f\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0200.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0200.png?v=6be00a6564",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0200.png?v=6be00a6564",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0200.png?v=6be00a6564",
-      "version": 1,
-      "fileHash": "6be00a6564c9374a322b777eac7f0d2259d8b92c781abb0135175013db860b4b",
-      "gitBlobSha": "7fa9e7d894e7de993f393dec16958f3afb090475",
-      "cardContentHash": "5bb59d7a81bec65f9e2df54b929cb6a5f74afe18eeda125eded4cb78d3caa1d9",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0200.png?v=fd3640105f",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0200.png?v=fd3640105f",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0200.png?v=fd3640105f",
+      "version": 2,
+      "fileHash": "fd3640105f09b35154122da8ef651108be90387db28cd7df3eb7ac37a10a9dcf",
+      "gitBlobSha": "194396c5fd21f8321fd5fe10efaca8e72f326eb7",
+      "cardContentHash": "43e47fcd55fd3123cb62c42be2a2922d7251238e579bef7e7832e83990163e48",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Hunter x Hunter",
@@ -15091,7 +15091,7 @@
         "cardIdInDeck": 125,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:14:18.785Z"
+      "updatedAt": "2026-11-29T18:59:09.816Z"
     },
     {
       "stableId": "0201",
@@ -16987,7 +16987,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956682_hclba",
+          "id": "tab_1795975380098_182as",
           "name": "Dragon Scan",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -16997,7 +16997,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956682_3dhxq",
+          "id": "bab_1795975380098_vxq44",
           "name": "Dragon Soul",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -17007,16 +17007,16 @@
       ],
       "flavorText": "“Holographic synchronization confirmed. KaibaCorp orbital satellites grant unrestricted battlefield dominance.”",
       "setNumber": "SET: YU_GI_OH_ 01",
-      "gmNotes": "{\"id\":\"acb_card_22\",\"stableId\":\"0022\",\"name\":\"Kaibacorp Access, Support Card\",\"hp\":1000,\"atk\":500,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0022.png?v=e405b76140\"}",
+      "gmNotes": "{\"id\":\"acb_card_22\",\"stableId\":\"0022\",\"name\":\"Kaibacorp Access, Support Card\",\"hp\":1000,\"atk\":500,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0022.png?v=5d9a632554\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0022.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0022.png?v=e405b76140",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0022.png?v=e405b76140",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0022.png?v=e405b76140",
-      "version": 1,
-      "fileHash": "e405b76140bbd6b417ae40bcf967995d300656b36e60f6ff47557879e7cbd0cf",
-      "gitBlobSha": "a01ec5a89ce1cd7b138324c935a3a6d457e01175",
-      "cardContentHash": "3d19cab98251081fc2af099128686c1c008698abee7bc4eca07342407d6fe895",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0022.png?v=5d9a632554",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0022.png?v=5d9a632554",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0022.png?v=5d9a632554",
+      "version": 2,
+      "fileHash": "5d9a6325547c0644c8dfeeee83d7e3639e602bfa277d3159da8af9f28c49831a",
+      "gitBlobSha": "a895d829488374fba9a7041130dfb9e41715b085",
+      "cardContentHash": "959a948b6ca6896793c5f40251f69a624e0124e9592f7a77440b99b3b6c322e6",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Yu-Gi-Oh!",
@@ -17029,7 +17029,7 @@
         "cardIdInDeck": 121,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:11.105Z"
+      "updatedAt": "2026-11-29T18:58:48.068Z"
     },
     "0023": {
       "stableId": "0023",
@@ -17203,7 +17203,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956682_7vr07",
+          "id": "tab_1795975380098_hmsax",
           "name": "Shared Soul",
           "trigger": "ATTACK",
           "phase": "TOURNAMENT",
@@ -17213,7 +17213,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956682_o6sxl",
+          "id": "bab_1795975380098_7q7gn",
           "name": "Millennium Tools",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -17223,16 +17223,16 @@
       ],
       "flavorText": "“The Millennium Rod bends the wills of mortals, turning trusted companions into relentless instruments of doom.”",
       "setNumber": "SET: YU_GI_OH_ 01",
-      "gmNotes": "{\"id\":\"acb_card_25\",\"stableId\":\"0025\",\"name\":\"Millennium Scepter, Support Card\",\"hp\":500,\"atk\":0,\"ev\":1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0025.png?v=a6bc826ba6\"}",
+      "gmNotes": "{\"id\":\"acb_card_25\",\"stableId\":\"0025\",\"name\":\"Millennium Scepter, Support Card\",\"hp\":500,\"atk\":0,\"ev\":1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0025.png?v=ebcf731f45\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0025.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0025.png?v=a6bc826ba6",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0025.png?v=a6bc826ba6",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0025.png?v=a6bc826ba6",
-      "version": 1,
-      "fileHash": "a6bc826ba60d0e9c852e4b8d14f851ef1892c1a2dd975960f15e746992a2eca0",
-      "gitBlobSha": "f0d79fdba9f914fb5db8167f10ccf176b0397dfb",
-      "cardContentHash": "96cbda300f321a14a93c1dbd9a6ee1aebb9e04659e74f2f626651f47be651725",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0025.png?v=ebcf731f45",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0025.png?v=ebcf731f45",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0025.png?v=ebcf731f45",
+      "version": 2,
+      "fileHash": "ebcf731f4507e15c1f149b95b30a32260f82e48dc2b2fecb4e943217dba1273a",
+      "gitBlobSha": "8dbc5a3b557221ea9fc7845dd2d292f4b09c8f45",
+      "cardContentHash": "e1463ab44f8f446f2a22d8c45763e506d9a20f2a728d8d801b29065aeafc5cfa",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Yu-Gi-Oh!",
@@ -17245,7 +17245,7 @@
         "cardIdInDeck": 124,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:13.093Z"
+      "updatedAt": "2026-11-29T18:58:49.456Z"
     },
     "0026": {
       "stableId": "0026",
@@ -19048,7 +19048,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956692_6imcc",
+          "id": "tab_1795975380106_q2j6v",
           "name": "Fire Will",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -19058,7 +19058,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956692_il0pb",
+          "id": "bab_1795975380106_c3t18",
           "name": "Fire Step",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -19068,16 +19068,16 @@
       ],
       "flavorText": "“Tireless sprints along the riverbank and metal tire drags forge the explosive aura required to unleash blazing hissatsu techniques.”",
       "setNumber": "SET: INAZUMA_EL 01",
-      "gmNotes": "{\"id\":\"acb_card_49\",\"stableId\":\"0049\",\"name\":\"Aura Farming, Support Card\",\"hp\":0,\"atk\":0,\"ev\":1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0049.png?v=23889b636e\"}",
+      "gmNotes": "{\"id\":\"acb_card_49\",\"stableId\":\"0049\",\"name\":\"Aura Farming, Support Card\",\"hp\":0,\"atk\":0,\"ev\":1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0049.png?v=5e846cf6b1\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0049.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0049.png?v=23889b636e",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0049.png?v=23889b636e",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0049.png?v=23889b636e",
-      "version": 1,
-      "fileHash": "23889b636ed47dc0d987b331abd602972db8b1f9dec189fc85e29fed2aea7012",
-      "gitBlobSha": "3a9de12d78c41e23f479958682ffd33b2052d4f6",
-      "cardContentHash": "893e7759dc352029cb2bc522c37d4b524ef7457b55811f0bd287c4683cdf3ee4",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0049.png?v=5e846cf6b1",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0049.png?v=5e846cf6b1",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0049.png?v=5e846cf6b1",
+      "version": 2,
+      "fileHash": "5e846cf6b12df2e4a83c03f486267ffa5c3e210f5dfafee629abaf4e5f27f550",
+      "gitBlobSha": "b03c7eaf2c8e7fa10545226c9c25972540a13237",
+      "cardContentHash": "fe01dabfab3aa344739f0fa8ae54d627db2d07392375c80ace75d3f0d20cadd8",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Inazuma Eleven",
@@ -19090,7 +19090,7 @@
         "cardIdInDeck": 122,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:21.864Z"
+      "updatedAt": "2026-11-29T18:58:51.712Z"
     },
     "0050": {
       "stableId": "0050",
@@ -19120,7 +19120,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956692_ioagq",
+          "id": "tab_1795975380106_s71wr",
           "name": "Cool Cooling",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -19130,7 +19130,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956692_1bfkc",
+          "id": "bab_1795975380106_152ir",
           "name": "Changing Ego",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -19140,16 +19140,16 @@
       ],
       "flavorText": "“A comforting relic woven with fraternal warmth, bridging the tender heart of Shirou with the ferocious spirit of Atsuya.”",
       "setNumber": "SET: INAZUMA_EL 01",
-      "gmNotes": "{\"id\":\"acb_card_50\",\"stableId\":\"0050\",\"name\":\"Fubuki's Scarf, Support Card\",\"hp\":0,\"atk\":0,\"ev\":1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0050.png?v=b68d83fa17\"}",
+      "gmNotes": "{\"id\":\"acb_card_50\",\"stableId\":\"0050\",\"name\":\"Fubuki's Scarf, Support Card\",\"hp\":0,\"atk\":0,\"ev\":1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0050.png?v=ce8759a520\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0050.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0050.png?v=b68d83fa17",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0050.png?v=b68d83fa17",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0050.png?v=b68d83fa17",
-      "version": 1,
-      "fileHash": "b68d83fa17e81611420173bb269fea14e99ce605f2574e177d568997910955a7",
-      "gitBlobSha": "7c67a2e075d7f84902679fd2122aa233eb58d26b",
-      "cardContentHash": "b23cd0d0ede12c3818b11acc1589729a8668fdfa282206fc802d32f81d6975e2",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0050.png?v=ce8759a520",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0050.png?v=ce8759a520",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0050.png?v=ce8759a520",
+      "version": 2,
+      "fileHash": "ce8759a520392c5466a89306cb5f4d8871ea68d0d7a4a05dde22450cc42ab42e",
+      "gitBlobSha": "902fbcdf35a5b4158c5db5073c2af85a81bef3f9",
+      "cardContentHash": "cea4bed18afae311b412680e7844930a1796258db3816171f16ef01e699257bb",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Inazuma Eleven",
@@ -19162,7 +19162,7 @@
         "cardIdInDeck": 123,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:21.993Z"
+      "updatedAt": "2026-11-29T18:58:53.144Z"
     },
     "0051": {
       "stableId": "0051",
@@ -19192,7 +19192,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956692_4q2lj",
+          "id": "tab_1795975380106_obddu",
           "name": "Command",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -19202,7 +19202,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956692_ox766",
+          "id": "bab_1795975380106_e3k9g",
           "name": "Captain Aura",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -19212,16 +19212,16 @@
       ],
       "flavorText": "“Tinted tactical lenses that eliminate peripheral distractions, revealing hidden passing lanes invisible to ordinary eyes.”",
       "setNumber": "SET: INAZUMA_EL 01",
-      "gmNotes": "{\"id\":\"acb_card_51\",\"stableId\":\"0051\",\"name\":\"Commander's Goggles, Support Card\",\"hp\":400,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0051.png?v=b8c399fadb\"}",
+      "gmNotes": "{\"id\":\"acb_card_51\",\"stableId\":\"0051\",\"name\":\"Commander's Goggles, Support Card\",\"hp\":400,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0051.png?v=f407083a62\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0051.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0051.png?v=b8c399fadb",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0051.png?v=b8c399fadb",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0051.png?v=b8c399fadb",
-      "version": 1,
-      "fileHash": "b8c399fadb4efc25a50f454be7b9e322bae1f15e6a2ea3c40b93f3b7b1868a7f",
-      "gitBlobSha": "cfcf4904c96158f930bc927619cdefc409c2bfce",
-      "cardContentHash": "5ceeb790b8afaf5a860bf0409486f6ab1ec2818bbfd1c0125a52626e9d355dc7",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0051.png?v=f407083a62",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0051.png?v=f407083a62",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0051.png?v=f407083a62",
+      "version": 2,
+      "fileHash": "f407083a62337aeb39c13d0261d827c8d8a68bd096bff9c02d9dba4e5432dd65",
+      "gitBlobSha": "2e450f4ac3eafd6ce44d3dce414487584b12d7ed",
+      "cardContentHash": "017552414245c87c66b7f698e66842a076813e1024a9c9eef868684e8e3b1bf1",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Inazuma Eleven",
@@ -19234,7 +19234,7 @@
         "cardIdInDeck": 124,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:22.147Z"
+      "updatedAt": "2026-11-29T18:58:54.699Z"
     },
     "0052": {
       "stableId": "0052",
@@ -20889,7 +20889,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956696_vdf35",
+          "id": "tab_1795975380108_nn9wl",
           "name": "Santoryu",
           "trigger": "ATTACK",
           "phase": "TOURNAMENT",
@@ -20899,7 +20899,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956696_dqp5y",
+          "id": "bab_1795975380108_kqoi7",
           "name": "Santoryu",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -20909,16 +20909,16 @@
       ],
       "flavorText": "“Masterwork scabbards crafted to house renowned meito blades, waiting for the instant of an unstoppable iaido draw.”",
       "setNumber": "SET: ONE_PIECE 01",
-      "gmNotes": "{\"id\":\"acb_card_73\",\"stableId\":\"0073\",\"name\":\"Katana Sheath, Support Card\",\"hp\":-500,\"atk\":800,\"ev\":-1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0073.png?v=b5837525af\"}",
+      "gmNotes": "{\"id\":\"acb_card_73\",\"stableId\":\"0073\",\"name\":\"Katana Sheath, Support Card\",\"hp\":-500,\"atk\":800,\"ev\":-1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0073.png?v=e7c1b2a0fb\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0073.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0073.png?v=b5837525af",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0073.png?v=b5837525af",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0073.png?v=b5837525af",
-      "version": 1,
-      "fileHash": "b5837525af9d64794a021f480c7f9f5f7f3f7676a07842c5d8dfcb7e00643765",
-      "gitBlobSha": "bf475985d346543b9114e74d955286f631542027",
-      "cardContentHash": "3f883e948e0cff0118d5ba27ab4998b546834727ccc63ca322c1080da673a26e",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0073.png?v=e7c1b2a0fb",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0073.png?v=e7c1b2a0fb",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0073.png?v=e7c1b2a0fb",
+      "version": 2,
+      "fileHash": "e7c1b2a0fb07d779ae383aa43e13e5900839d34f8c57b9c1c54a480f6ecd91ad",
+      "gitBlobSha": "894616cc8ff024770b968fb3acfcc360d6b248b9",
+      "cardContentHash": "3f05702291184b440f6d6480b1197cf39a497cb23fe90db301b916ec6a47f064",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "One Piece",
@@ -20931,7 +20931,7 @@
         "cardIdInDeck": 121,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:30.069Z"
+      "updatedAt": "2026-11-29T18:58:56.473Z"
     },
     "0074": {
       "stableId": "0074",
@@ -22805,7 +22805,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956699_xgz1q",
+          "id": "tab_1795975380111_9h8kh",
           "name": "Dark Pact",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -22815,7 +22815,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956699_cvbgw",
+          "id": "bab_1795975380111_d2hso",
           "name": "Skill Grant",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -22825,16 +22825,16 @@
       ],
       "flavorText": "“When a True Demon Lord awakens, the Harvest Festival bestows divine evolutionary gifts across the soul corridor, blessing loyal retainers with transcendent power.”",
       "setNumber": "SET: SLIME_TENS 01",
-      "gmNotes": "{\"id\":\"acb_card_98\",\"stableId\":\"0098\",\"name\":\"Demon Lord's Blessing, Support Card\",\"hp\":300,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0098.png?v=92c37e72d1\"}",
+      "gmNotes": "{\"id\":\"acb_card_98\",\"stableId\":\"0098\",\"name\":\"Demon Lord's Blessing, Support Card\",\"hp\":300,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0098.png?v=ac854f07d0\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0098.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0098.png?v=92c37e72d1",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0098.png?v=92c37e72d1",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0098.png?v=92c37e72d1",
-      "version": 1,
-      "fileHash": "92c37e72d18ddc144cb7bc22bc6e027a5ae49b5fbd0d0075bec1a6b1bb583e13",
-      "gitBlobSha": "876b1c97193bd83b27d7b9435843b1b56344bcdb",
-      "cardContentHash": "de2cb75bb434bd2e1475b429e25c376b2e44ffa1e105bd01c2372741b4beb853",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0098.png?v=ac854f07d0",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0098.png?v=ac854f07d0",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0098.png?v=ac854f07d0",
+      "version": 2,
+      "fileHash": "ac854f07d08178b1f47f4ab1261cdd691e2e24be1761601525c9bdd38d4f6498",
+      "gitBlobSha": "5ba63b6353c8ccc470e0b9ca7fcfd7f108becbb7",
+      "cardContentHash": "6ed6872cf4f5efad53a36491a1ac756a4b1e91f41e2cb89e1b34802d01fdc3d8",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Slime Tensei",
@@ -22847,7 +22847,7 @@
         "cardIdInDeck": 121,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:38.253Z"
+      "updatedAt": "2026-11-29T18:58:57.951Z"
     },
     "0099": {
       "stableId": "0099",
@@ -24964,7 +24964,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956704_76j1f",
+          "id": "tab_1795975380114_ec2ew",
           "name": "Otherworldly Tech",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -24974,7 +24974,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956704_qq7hz",
+          "id": "bab_1795975380114_7p543",
           "name": "Digital Calculation",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -24984,16 +24984,16 @@
       ],
       "flavorText": "“A relic from another world. On this glowing screen, four characters conquered every high score: 『 』.”",
       "setNumber": "SET: NO_GAME_NO 01",
-      "gmNotes": "{\"id\":\"acb_card_126\",\"stableId\":\"0126\",\"name\":\"Shiro's Smartphone, Support Card\",\"hp\":300,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0126.png?v=4cc8afe1f2\"}",
+      "gmNotes": "{\"id\":\"acb_card_126\",\"stableId\":\"0126\",\"name\":\"Shiro's Smartphone, Support Card\",\"hp\":300,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0126.png?v=7bb7a8bf64\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0126.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0126.png?v=4cc8afe1f2",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0126.png?v=4cc8afe1f2",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0126.png?v=4cc8afe1f2",
-      "version": 1,
-      "fileHash": "4cc8afe1f2aafab6ce2cc7c77a586c4fb6c5c59826c6c4b51524e6ac703e1e24",
-      "gitBlobSha": "c182d0976009fb5e2af104f5848230828c969c82",
-      "cardContentHash": "a2a584cff9cbfde93e18447e290216b73c3343b879188595830d696ea7be2d22",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0126.png?v=7bb7a8bf64",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0126.png?v=7bb7a8bf64",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0126.png?v=7bb7a8bf64",
+      "version": 2,
+      "fileHash": "7bb7a8bf6467046e7c3369e4751ef55982975444b6a4ae01b4d182175f10e0fc",
+      "gitBlobSha": "55e03a044bd10c95b6a8d8f86daf2b277232756f",
+      "cardContentHash": "d18b01be0c5f2fcf356322763940dd4995dd91f4b8ecfeedb604fa6308e4c8d5",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "No Game No Life",
@@ -25006,7 +25006,7 @@
         "cardIdInDeck": 124,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:46.793Z"
+      "updatedAt": "2026-11-29T18:58:59.571Z"
     },
     "0127": {
       "stableId": "0127",
@@ -26405,7 +26405,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956707_30ui8",
+          "id": "tab_1795975380117_hrhkv",
           "name": "Reality Marble Seed",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -26415,7 +26415,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956707_zn5lc",
+          "id": "bab_1795975380117_jvv66",
           "name": "Dynamis",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -26425,16 +26425,16 @@
       ],
       "flavorText": "“Divine bulls trampling through thunderclouds, pulling the sacred war chariot across the sky with lightning crackling from its iron wheels.”",
       "setNumber": "SET: FATE___ZER 01",
-      "gmNotes": "{\"id\":\"acb_card_146\",\"stableId\":\"0146\",\"name\":\"Gordius Wheel, Support Card\",\"hp\":0,\"atk\":100,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0146.png?v=da0ddb10d6\"}",
+      "gmNotes": "{\"id\":\"acb_card_146\",\"stableId\":\"0146\",\"name\":\"Gordius Wheel, Support Card\",\"hp\":0,\"atk\":100,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0146.png?v=6ad1be8b7c\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0146.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0146.png?v=da0ddb10d6",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0146.png?v=da0ddb10d6",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0146.png?v=da0ddb10d6",
-      "version": 1,
-      "fileHash": "da0ddb10d65b2782b2f5d0d495198f6c91c0b98d25910b93283372e05f6367c4",
-      "gitBlobSha": "0210e3b898c037b9da215892aa941ec3b3446a75",
-      "cardContentHash": "fc628a5b0e720539a102ff0db022529665e9549e5d56f7f1868c7806f2f2192c",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0146.png?v=6ad1be8b7c",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0146.png?v=6ad1be8b7c",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0146.png?v=6ad1be8b7c",
+      "version": 2,
+      "fileHash": "6ad1be8b7cdc93f55fee7f583bc7fa465421ea2fa793c218ab35739a50428b2e",
+      "gitBlobSha": "a2cd63eb0259cf4701946536e690f18275d7cd5c",
+      "cardContentHash": "c0c1b141c85feac29a3f317bc75f420dc18363f66ea6f8c0ff29ab91fc9ade17",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Fate / Zero",
@@ -26447,7 +26447,7 @@
         "cardIdInDeck": 119,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:13:55.479Z"
+      "updatedAt": "2026-11-29T18:59:01.348Z"
     },
     "0147": {
       "stableId": "0147",
@@ -28349,7 +28349,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956712_vojyw",
+          "id": "tab_1795975380120_tthsc",
           "name": "Basic Rigging",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -28359,7 +28359,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956712_e29le",
+          "id": "bab_1795975380120_17oxq",
           "name": "Mobility Assist",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -28369,16 +28369,16 @@
       ],
       "flavorText": "“A revolutionary miniature exoskeleton that turns mortal flesh into supercharged muscle, paving the way for the next generation of Knight Runners.”",
       "setNumber": "SET: KNIGHTS___ 01",
-      "gmNotes": "{\"id\":\"acb_card_173\",\"stableId\":\"0173\",\"name\":\"Silhouette Gear, Support Card\",\"hp\":200,\"atk\":200,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0173.png?v=0ba5d5b6b9\"}",
+      "gmNotes": "{\"id\":\"acb_card_173\",\"stableId\":\"0173\",\"name\":\"Silhouette Gear, Support Card\",\"hp\":200,\"atk\":200,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0173.png?v=8eaab8509b\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0173.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0173.png?v=0ba5d5b6b9",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0173.png?v=0ba5d5b6b9",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0173.png?v=0ba5d5b6b9",
-      "version": 1,
-      "fileHash": "0ba5d5b6b90bb367c5a278600b65e0c339d6ff03db461c30ddfe13c8d65d555c",
-      "gitBlobSha": "a2592a9040c5d01bb025736de34c765d474dbeb2",
-      "cardContentHash": "27f32e4ddb3d5723126b78baf859310419e3befc49c1551f37c17c24afc540db",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0173.png?v=8eaab8509b",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0173.png?v=8eaab8509b",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0173.png?v=8eaab8509b",
+      "version": 2,
+      "fileHash": "8eaab8509b7b989cf1160e241949274a2953fb38736471ce575c971d3966048f",
+      "gitBlobSha": "c21dc4834ec9364952bc0be6cd87a7b78e344b81",
+      "cardContentHash": "394226cf3058cd99ae5718674daadce92cc95853213933bff60f87d080bb5273",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Knights & Magic",
@@ -28391,7 +28391,7 @@
         "cardIdInDeck": 121,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:14:08.135Z"
+      "updatedAt": "2026-11-29T18:59:02.849Z"
     },
     "0174": {
       "stableId": "0174",
@@ -28421,7 +28421,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956712_xyojb",
+          "id": "tab_1795975380120_m1bxh",
           "name": "Cavalry Charge",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -28431,7 +28431,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956712_6gzv4",
+          "id": "bab_1795975380120_7ycjw",
           "name": "Trample",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -28441,16 +28441,16 @@
       ],
       "flavorText": "“Condensing explosive combustion spells into rapid-fire kinetic slugs. A single marksman can now puncture heavy steel plating from leagues away.”",
       "setNumber": "SET: KNIGHTS___ 01",
-      "gmNotes": "{\"id\":\"acb_card_174\",\"stableId\":\"0174\",\"name\":\"Magical Musket, Support Card\",\"hp\":0,\"atk\":500,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0174.png?v=bd5160a263\"}",
+      "gmNotes": "{\"id\":\"acb_card_174\",\"stableId\":\"0174\",\"name\":\"Magical Musket, Support Card\",\"hp\":0,\"atk\":500,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0174.png?v=8bfc82270a\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0174.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0174.png?v=bd5160a263",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0174.png?v=bd5160a263",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0174.png?v=bd5160a263",
-      "version": 1,
-      "fileHash": "bd5160a263ab025b4fa14e7c379088e2bf8a7dc7469eae83a347f8e2f47c027d",
-      "gitBlobSha": "6b8cd3462be66e1670af97f4cf30197366fe939a",
-      "cardContentHash": "c2fceb6d8e8ea037047dd43d32adeba2647e6bdaf585f318a8e0779d74d3c70d",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0174.png?v=8bfc82270a",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0174.png?v=8bfc82270a",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0174.png?v=8bfc82270a",
+      "version": 2,
+      "fileHash": "8bfc82270a627bd33f151388cd89238d803bcf53f19d50b9769e15c5484d5706",
+      "gitBlobSha": "2c5528ee5f60b48a718ad2c0fba8334a73c68143",
+      "cardContentHash": "357b0cc019354366e058b6198f68ef9b66c7db8678f0114ed11cf8a84c782452",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Knights & Magic",
@@ -28463,7 +28463,7 @@
         "cardIdInDeck": 122,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:14:08.228Z"
+      "updatedAt": "2026-11-29T18:59:03.899Z"
     },
     "0175": {
       "stableId": "0175",
@@ -28493,7 +28493,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956712_er34n",
+          "id": "tab_1795975380120_d1j6q",
           "name": "Weapon Mastery",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -28503,7 +28503,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956712_c3zsi",
+          "id": "bab_1795975380120_3pc57",
           "name": "Blade Flurry",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -28513,16 +28513,16 @@
       ],
       "flavorText": "“Splitting control between propulsion and artillery through twin-cockpit synergy. When fraternal harmony guides the machine, its efficiency doubles.”",
       "setNumber": "SET: KNIGHTS___ 01",
-      "gmNotes": "{\"id\":\"acb_card_175\",\"stableId\":\"0175\",\"name\":\"Twin Pilots, Support Card\",\"hp\":0,\"atk\":600,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0175.png?v=198a804a04\"}",
+      "gmNotes": "{\"id\":\"acb_card_175\",\"stableId\":\"0175\",\"name\":\"Twin Pilots, Support Card\",\"hp\":0,\"atk\":600,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0175.png?v=0c636a6931\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0175.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0175.png?v=198a804a04",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0175.png?v=198a804a04",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0175.png?v=198a804a04",
-      "version": 1,
-      "fileHash": "198a804a0426465d159a69922af1ca71c73ea8a65d3f3fbb7126603568a1db78",
-      "gitBlobSha": "e3f5b380774314e6cb3984823c2814b2da3575e3",
-      "cardContentHash": "0d26e1bbd306f5a6fcf1e66f7cc389e9581aa27dc4aaa0a25006cf1222e4b75c",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0175.png?v=0c636a6931",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0175.png?v=0c636a6931",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0175.png?v=0c636a6931",
+      "version": 2,
+      "fileHash": "0c636a6931369571d0ac9c45473730cd5388025e9a5093f1ead5ab9fa7003e88",
+      "gitBlobSha": "ebe5091379cd712d30c78be96d8a42347ef8c7ee",
+      "cardContentHash": "8cedc82b8db29fb1e39903088824fabf8d6235e2d9101873fe5fbb6cbda2dec9",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Knights & Magic",
@@ -28535,7 +28535,7 @@
         "cardIdInDeck": 123,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:14:10.547Z"
+      "updatedAt": "2026-11-29T18:59:04.788Z"
     },
     "0176": {
       "stableId": "0176",
@@ -28565,7 +28565,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956712_rwjrz",
+          "id": "tab_1795975380120_tp50b",
           "name": "Heavy Plating",
           "trigger": "DEFEND",
           "phase": "TOURNAMENT",
@@ -28575,7 +28575,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956712_0ygjo",
+          "id": "bab_1795975380120_1t0r7",
           "name": "Phalanx",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -28585,16 +28585,16 @@
       ],
       "flavorText": "“A colossal wall of reinforced alloy and warding hexes. Under its sheltering shadow, entire squadrons weather the fury of cannonfire unscathed.”",
       "setNumber": "SET: KNIGHTS___ 01",
-      "gmNotes": "{\"id\":\"acb_card_176\",\"stableId\":\"0176\",\"name\":\"Ardi's Tower Shield, Support Card\",\"hp\":800,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0176.png?v=d7238ba2e4\"}",
+      "gmNotes": "{\"id\":\"acb_card_176\",\"stableId\":\"0176\",\"name\":\"Ardi's Tower Shield, Support Card\",\"hp\":800,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0176.png?v=33a1925ebd\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0176.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0176.png?v=d7238ba2e4",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0176.png?v=d7238ba2e4",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0176.png?v=d7238ba2e4",
-      "version": 1,
-      "fileHash": "d7238ba2e43efbb8e72180eea2a48e70aac07319b3071821e1636fb70c5ecd1f",
-      "gitBlobSha": "c88f85462fd206de832dd43b257c72923086a6ca",
-      "cardContentHash": "7328de71c701b02aa0c26f5efd28c09a87e4abafd8bfe47d63176739f1edafda",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0176.png?v=33a1925ebd",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0176.png?v=33a1925ebd",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0176.png?v=33a1925ebd",
+      "version": 2,
+      "fileHash": "33a1925ebd9db7bdb47cc15361c170757d7c9d7af21698b76259c5e83abc26e4",
+      "gitBlobSha": "ffea1e07118af7aeb65299bee14d445767e8f825",
+      "cardContentHash": "472eae7b028077b05fee221aa52f350a37ebf52d50b2ff96ddaee6abe23fabf1",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Knights & Magic",
@@ -28607,7 +28607,7 @@
         "cardIdInDeck": 124,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:14:10.040Z"
+      "updatedAt": "2026-11-29T18:59:06.535Z"
     },
     "0177": {
       "stableId": "0177",
@@ -30345,7 +30345,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956717_1dcda",
+          "id": "tab_1795975380123_vu2uc",
           "name": "Avenger's Investigation",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -30355,7 +30355,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956717_zo41z",
+          "id": "bab_1795975380123_2k0ge",
           "name": "Do a Vow",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -30365,16 +30365,16 @@
       ],
       "flavorText": "“A dagger of nen wrapped around the target’s heart. Obey the terms of the vow, or the blade pierces your life in an instant.”",
       "setNumber": "SET: HUNTER_X_H 01",
-      "gmNotes": "{\"id\":\"acb_card_199\",\"stableId\":\"0199\",\"name\":\"Judgment Chain, Support Card\",\"hp\":500,\"atk\":300,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0199.png?v=1246479460\"}",
+      "gmNotes": "{\"id\":\"acb_card_199\",\"stableId\":\"0199\",\"name\":\"Judgment Chain, Support Card\",\"hp\":500,\"atk\":300,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0199.png?v=b7a7820814\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0199.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0199.png?v=1246479460",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0199.png?v=1246479460",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0199.png?v=1246479460",
-      "version": 1,
-      "fileHash": "12464794600cb4934f56914c3a941ccc79e01184e068107002aa5ef48f7b3f10",
-      "gitBlobSha": "dd809e3d7353225d9d0699857c5ab591bebcbab5",
-      "cardContentHash": "cd1f337a1a2d03f398776828f9e2afe31a85e31fc1a59614273448e7100bcb1b",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0199.png?v=b7a7820814",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0199.png?v=b7a7820814",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0199.png?v=b7a7820814",
+      "version": 2,
+      "fileHash": "b7a782081434f914cd0dfeea0a6727dc3fa4f3098933de533bf41f3ce0567841",
+      "gitBlobSha": "eea0f8aa6331f55507104722153f3de15ad54502",
+      "cardContentHash": "f3f9ad8d8af97b5da5b5451d10ca00898879f4d7dafa5b4f7b9714d59081a9c6",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Hunter x Hunter",
@@ -30387,7 +30387,7 @@
         "cardIdInDeck": 124,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:14:18.184Z"
+      "updatedAt": "2026-11-29T18:59:08.314Z"
     },
     "0200": {
       "stableId": "0200",
@@ -30417,7 +30417,7 @@
       ],
       "tournamentAbilities": [
         {
-          "id": "tab_1793157956717_p9acd",
+          "id": "tab_1795975380123_cybu6",
           "name": "Emergency Supplies",
           "trigger": "AUTO",
           "phase": "TOURNAMENT",
@@ -30427,7 +30427,7 @@
       ],
       "battleAbilities": [
         {
-          "id": "bab_1793157956717_zij7l",
+          "id": "bab_1795975380123_bftte",
           "name": "Doctor's Toolkit",
           "trigger": "ATTACH",
           "phase": "BATTLE",
@@ -30437,16 +30437,16 @@
       ],
       "flavorText": "“Packed with scalpel kits, antidote vials, and first-aid supplies. In the heat of deadly combat, a quick suture can mean the difference between life and death.”",
       "setNumber": "SET: HUNTER_X_H 01",
-      "gmNotes": "{\"id\":\"acb_card_200\",\"stableId\":\"0200\",\"name\":\"Medical Bag, Support Card\",\"hp\":700,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0200.png?v=6be00a6564\"}",
+      "gmNotes": "{\"id\":\"acb_card_200\",\"stableId\":\"0200\",\"name\":\"Medical Bag, Support Card\",\"hp\":700,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0200.png?v=fd3640105f\"}",
       "ttsDescription": "Suporte Equipment",
       "imagePath": "cards/0200.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0200.png?v=6be00a6564",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0200.png?v=6be00a6564",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0200.png?v=6be00a6564",
-      "version": 1,
-      "fileHash": "6be00a6564c9374a322b777eac7f0d2259d8b92c781abb0135175013db860b4b",
-      "gitBlobSha": "7fa9e7d894e7de993f393dec16958f3afb090475",
-      "cardContentHash": "5bb59d7a81bec65f9e2df54b929cb6a5f74afe18eeda125eded4cb78d3caa1d9",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0200.png?v=fd3640105f",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0200.png?v=fd3640105f",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0200.png?v=fd3640105f",
+      "version": 2,
+      "fileHash": "fd3640105f09b35154122da8ef651108be90387db28cd7df3eb7ac37a10a9dcf",
+      "gitBlobSha": "194396c5fd21f8321fd5fe10efaca8e72f326eb7",
+      "cardContentHash": "43e47fcd55fd3123cb62c42be2a2922d7251238e579bef7e7832e83990163e48",
       "layoutMode": "full-art",
       "decksheet": {
         "universe": "Hunter x Hunter",
@@ -30459,7 +30459,7 @@
         "cardIdInDeck": 125,
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
-      "updatedAt": "2026-10-28T15:14:18.785Z"
+      "updatedAt": "2026-11-29T18:59:09.816Z"
     },
     "0201": {
       "stableId": "0201",
