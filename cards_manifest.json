@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-10-28T15:14:18.785Z",
+  "generatedAt": "2026-11-29T18:05:55.749Z",
   "repository": "edorapsoficial-alt/acb-card-assets",
   "branch": "main",
   "publishDir": "cards",
@@ -8,7 +8,7 @@
   "rawBaseUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main",
   "preferredUrlType": "pages",
   "officialCardBackUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/",
-  "totalCards": 203,
+  "totalCards": 206,
   "cards": [
     {
       "stableId": "0001",
@@ -13453,75 +13453,6 @@
       "updatedAt": "2026-10-28T15:14:10.408Z"
     },
     {
-      "stableId": "0179_po",
-      "originalId": "acb_card_179_po",
-      "cardNumber": "No. 179 [Po]",
-      "name": "GON",
-      "subtitle": "Unleashed Potential (Po)",
-      "fullName": "Gon, Unleashed Potential (Po)",
-      "cardType": "Character",
-      "rarity": "Gold",
-      "cost": 5,
-      "universe": "Hunter x Hunter",
-      "primaryElement": "Fighter",
-      "weaknesses": [],
-      "strengths": [],
-      "neutrals": [],
-      "hp": 4300,
-      "atk": 1500,
-      "ev": 5,
-      "characterType": "Human",
-      "keywords": [
-        "Sniper",
-        "Nen Master"
-      ],
-      "tournamentAbilities": [
-        {
-          "id": "tab_1793157956713_8lqom",
-          "name": "Advanced Nen",
-          "trigger": "DEFEND",
-          "phase": "TOURNAMENT",
-          "description": "Generate 1 Energy. When you play this card, choose one stance for the round: [Ko], [Ken], or [Shu]. [Ko]: Attack: All opponents discard 2 cards at random; you cannot use Defend abilities until the start of your next turn. [Ken]: Defend: Negate an opponent's Attack keyword targeting you; discard this card from your hand to generate 1 Energy. [Shu]: Target 1 card in your hand; it gains Retain (1) this turn.",
-          "icon": "shield-check"
-        }
-      ],
-      "battleAbilities": [
-        {
-          "id": "bab_1793157956713_nxsa4",
-          "name": "Jajanken: Po",
-          "trigger": "NEN",
-          "phase": "BATTLE",
-          "description": "Once per game: [Po ✋] - This character's next attack can target any character in the opponent's Reserve line. Nen 6: Recharge this character's (Active) skill.",
-          "icon": "orbit"
-        }
-      ],
-      "flavorText": "“Emitting nen into an explosive ranged blast... Jajanken: Po!”",
-      "setNumber": "SET: HUNTER_X_H 01",
-      "gmNotes": "{\"id\":\"acb_card_179_po\",\"stableId\":\"0179_po\",\"name\":\"Gon, Unleashed Potential (Po)\",\"hp\":4300,\"atk\":1500,\"ev\":5,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0179_po.png?v=4d3effa27d\"}",
-      "ttsDescription": "Lutador Ouro",
-      "imagePath": "cards/0179_po.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0179_po.png?v=4d3effa27d",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0179_po.png?v=4d3effa27d",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0179_po.png?v=4d3effa27d",
-      "version": 1,
-      "fileHash": "4d3effa27d4b5055d5320ae9cd29f2d36038db644807ccd1b64a25b2b9699b2c",
-      "gitBlobSha": "aef414627cfe142ab2240e8a51d976dd93eef859",
-      "cardContentHash": "c1d8d15ceb6a40fba8cd27e3d1cec004c1fe8336d7906084cd6a5fd5712cadd5",
-      "layoutMode": "full-art",
-      "decksheet": {
-        "universe": "Hunter x Hunter",
-        "sheetName": "ACB_Hunter_x_Hunter_FullArt_Deck",
-        "columns": 7,
-        "rows": 4,
-        "slotIndex": 3,
-        "row": 0,
-        "col": 3,
-        "cardIdInDeck": 103,
-        "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
-      },
-      "updatedAt": "2026-10-28T15:14:09.647Z"
-    },
-    {
       "stableId": "0179_chi",
       "originalId": "acb_card_179_chi",
       "cardNumber": "No. 179 [Chi]",
@@ -13589,6 +13520,75 @@
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
       "updatedAt": "2026-10-28T15:14:12.208Z"
+    },
+    {
+      "stableId": "0179_po",
+      "originalId": "acb_card_179_po",
+      "cardNumber": "No. 179 [Po]",
+      "name": "GON",
+      "subtitle": "Unleashed Potential (Po)",
+      "fullName": "Gon, Unleashed Potential (Po)",
+      "cardType": "Character",
+      "rarity": "Gold",
+      "cost": 5,
+      "universe": "Hunter x Hunter",
+      "primaryElement": "Fighter",
+      "weaknesses": [],
+      "strengths": [],
+      "neutrals": [],
+      "hp": 4300,
+      "atk": 1500,
+      "ev": 5,
+      "characterType": "Human",
+      "keywords": [
+        "Sniper",
+        "Nen Master"
+      ],
+      "tournamentAbilities": [
+        {
+          "id": "tab_1793157956713_8lqom",
+          "name": "Advanced Nen",
+          "trigger": "DEFEND",
+          "phase": "TOURNAMENT",
+          "description": "Generate 1 Energy. When you play this card, choose one stance for the round: [Ko], [Ken], or [Shu]. [Ko]: Attack: All opponents discard 2 cards at random; you cannot use Defend abilities until the start of your next turn. [Ken]: Defend: Negate an opponent's Attack keyword targeting you; discard this card from your hand to generate 1 Energy. [Shu]: Target 1 card in your hand; it gains Retain (1) this turn.",
+          "icon": "shield-check"
+        }
+      ],
+      "battleAbilities": [
+        {
+          "id": "bab_1793157956713_nxsa4",
+          "name": "Jajanken: Po",
+          "trigger": "NEN",
+          "phase": "BATTLE",
+          "description": "Once per game: [Po ✋] - This character's next attack can target any character in the opponent's Reserve line. Nen 6: Recharge this character's (Active) skill.",
+          "icon": "orbit"
+        }
+      ],
+      "flavorText": "“Emitting nen into an explosive ranged blast... Jajanken: Po!”",
+      "setNumber": "SET: HUNTER_X_H 01",
+      "gmNotes": "{\"id\":\"acb_card_179_po\",\"stableId\":\"0179_po\",\"name\":\"Gon, Unleashed Potential (Po)\",\"hp\":4300,\"atk\":1500,\"ev\":5,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0179_po.png?v=4d3effa27d\"}",
+      "ttsDescription": "Lutador Ouro",
+      "imagePath": "cards/0179_po.png",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0179_po.png?v=4d3effa27d",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0179_po.png?v=4d3effa27d",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0179_po.png?v=4d3effa27d",
+      "version": 1,
+      "fileHash": "4d3effa27d4b5055d5320ae9cd29f2d36038db644807ccd1b64a25b2b9699b2c",
+      "gitBlobSha": "aef414627cfe142ab2240e8a51d976dd93eef859",
+      "cardContentHash": "c1d8d15ceb6a40fba8cd27e3d1cec004c1fe8336d7906084cd6a5fd5712cadd5",
+      "layoutMode": "full-art",
+      "decksheet": {
+        "universe": "Hunter x Hunter",
+        "sheetName": "ACB_Hunter_x_Hunter_FullArt_Deck",
+        "columns": 7,
+        "rows": 4,
+        "slotIndex": 3,
+        "row": 0,
+        "col": 3,
+        "cardIdInDeck": 103,
+        "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
+      },
+      "updatedAt": "2026-10-28T15:14:09.647Z"
     },
     {
       "stableId": "0180",
@@ -15164,6 +15164,217 @@
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
       "updatedAt": "2026-10-28T15:14:18.345Z"
+    },
+    {
+      "stableId": "0202",
+      "originalId": "acb_card_202",
+      "cardNumber": "No. 202",
+      "name": "ANONYMOUS HERO",
+      "subtitle": "The Grunt",
+      "fullName": "Anonymous Hero, The Grunt",
+      "cardType": "Character",
+      "rarity": "Common",
+      "cost": 0,
+      "universe": "ACB Base",
+      "primaryElement": "Neutral",
+      "weaknesses": [],
+      "strengths": [],
+      "neutrals": [],
+      "hp": 500,
+      "atk": 100,
+      "ev": 1,
+      "characterType": "None",
+      "keywords": [
+        "Starter",
+        "Energy"
+      ],
+      "tournamentAbilities": [
+        {
+          "id": "tab_1795975380124_4qi3h",
+          "name": "Basic Effort",
+          "trigger": "AUTO",
+          "phase": "TOURNAMENT",
+          "description": "Generate 1 Energy.",
+          "icon": "zap"
+        }
+      ],
+      "battleAbilities": [
+        {
+          "id": "bab_1795975380124_w37st",
+          "name": "No Ability",
+          "trigger": "ACTIVE",
+          "phase": "BATTLE",
+          "description": "Nothing.",
+          "icon": "swords"
+        }
+      ],
+      "flavorText": "“No famous name, no flashy powers—just raw grit stepping onto the battlefront where every legend begins.”",
+      "setNumber": "SET: ACB_BASE 01",
+      "gmNotes": "{\"id\":\"acb_card_202\",\"stableId\":\"0202\",\"name\":\"Anonymous Hero, The Grunt\",\"hp\":500,\"atk\":100,\"ev\":1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0202.png?v=67243ed36a\"}",
+      "ttsDescription": "Neutro Comum",
+      "imagePath": "cards/0202.png",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0202.png?v=67243ed36a",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0202.png?v=67243ed36a",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0202.png?v=67243ed36a",
+      "version": 1,
+      "fileHash": "67243ed36a31e64de7bb267d4bd4f6ec9bf1ce7f41df70c1bfac67190492abee",
+      "gitBlobSha": "44859919f7867957482e9ffa089bb0b102e11ddf",
+      "cardContentHash": "151cb8a6210e66a892551092c67e3c6542a8dcb1f3d6044c6a689b4b7f234b30",
+      "layoutMode": "full-art",
+      "decksheet": {
+        "universe": "Yu-Gi-Oh!",
+        "sheetName": "ACB_Yu-Gi-Oh!_Decksheet",
+        "columns": 5,
+        "rows": 2,
+        "slotIndex": 0,
+        "row": 0,
+        "col": 0,
+        "cardIdInDeck": 100,
+        "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
+      },
+      "updatedAt": "2026-11-29T18:05:48.751Z"
+    },
+    {
+      "stableId": "0203",
+      "originalId": "acb_card_203",
+      "cardNumber": "No. 203",
+      "name": "RESIDUAL ENERGY",
+      "subtitle": "Event Card",
+      "fullName": "Residual Energy, Event Card",
+      "cardType": "Support",
+      "supportSubtype": "Event",
+      "rarity": "Special",
+      "cost": 0,
+      "universe": "ACB Base",
+      "primaryElement": "Neutral",
+      "weaknesses": [],
+      "strengths": [],
+      "neutrals": [],
+      "hp": 0,
+      "atk": 0,
+      "ev": 0,
+      "characterType": "Human",
+      "keywords": [
+        "Starter",
+        "Healer",
+        "Event"
+      ],
+      "tournamentAbilities": [
+        {
+          "id": "tab_1795975380124_wp5ti",
+          "name": "Inert",
+          "trigger": "AUTO",
+          "phase": "TOURNAMENT",
+          "description": "This card does not generate Energy.",
+          "icon": "zap"
+        }
+      ],
+      "battleAbilities": [
+        {
+          "id": "bab_1795975380124_jwd0t",
+          "name": "Energy Recover",
+          "trigger": "ACTIVE",
+          "phase": "BATTLE",
+          "description": "Heal 100 HP.",
+          "icon": "swords"
+        }
+      ],
+      "flavorText": "“Faint sparks left behind on the empty asphalt after a fierce clash. Too weak to recruit, yet just enough to keep fighting.”",
+      "setNumber": "SET: ACB_BASE 01",
+      "gmNotes": "{\"id\":\"acb_card_203\",\"stableId\":\"0203\",\"name\":\"Residual Energy, Event Card\",\"hp\":0,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0203.png?v=a7dc7e0d5e\"}",
+      "ttsDescription": "Suporte Event",
+      "imagePath": "cards/0203.png",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0203.png?v=a7dc7e0d5e",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0203.png?v=a7dc7e0d5e",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0203.png?v=a7dc7e0d5e",
+      "version": 1,
+      "fileHash": "a7dc7e0d5ee5f5a6604a2057eea9f39752a8cd9f77752e48aad2c924b72b5e54",
+      "gitBlobSha": "b6f312f509af01569ed5a8c4d31808b58a3db2d7",
+      "cardContentHash": "a3e48527e4c3e99aec5abb977f3ca487b80e902335a2336e7f1990b69c523904",
+      "layoutMode": "full-art",
+      "decksheet": {
+        "universe": "Yu-Gi-Oh!",
+        "sheetName": "ACB_Yu-Gi-Oh!_Decksheet",
+        "columns": 5,
+        "rows": 2,
+        "slotIndex": 2,
+        "row": 0,
+        "col": 2,
+        "cardIdInDeck": 102,
+        "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
+      },
+      "updatedAt": "2026-11-29T18:05:55.727Z"
+    },
+    {
+      "stableId": "0204",
+      "originalId": "acb_card_204",
+      "cardNumber": "No. 204",
+      "name": "ACB ASSOCIATE",
+      "subtitle": "Totally Not Suspect Card Trader",
+      "fullName": "Acb Associate, Totally Not Suspect Card Trader",
+      "cardType": "Character",
+      "rarity": "Common",
+      "cost": 3,
+      "universe": "ACB Base",
+      "primaryElement": "Neutral",
+      "weaknesses": [],
+      "strengths": [],
+      "neutrals": [],
+      "hp": 9999,
+      "atk": 9999,
+      "ev": 9999,
+      "characterType": "Trader",
+      "keywords": [
+        "Starter",
+        "Energy Battery",
+        "Card Draw",
+        "Sacrifice"
+      ],
+      "tournamentAbilities": [
+        {
+          "id": "tab_1795975380124_i2qus",
+          "name": "Would You Make That Deal?",
+          "trigger": "AUTO",
+          "phase": "TOURNAMENT",
+          "description": "Generate 2 Energy and draw a card. Remove this card at the end of the round that it was played. This card cannot be used to recruit Boss rarity characters.",
+          "icon": "sparkles"
+        }
+      ],
+      "battleAbilities": [
+        {
+          "id": "bab_1795975380124_lm7xn",
+          "name": "I Would Make That Deal!",
+          "trigger": "PASSIVE",
+          "phase": "BATTLE",
+          "description": "This card cannot be used in Tournaments, nor in Team Assembly.",
+          "icon": "book-open"
+        }
+      ],
+      "flavorText": "“A crisp suit, dark shades, and a pocket full of rare cards. Don’t ask where he got them—just take the deal before he vanishes.”",
+      "setNumber": "SET: ACB_BASE 01",
+      "gmNotes": "{\"id\":\"acb_card_204\",\"stableId\":\"0204\",\"name\":\"Acb Associate, Totally Not Suspect Card Trader\",\"hp\":9999,\"atk\":9999,\"ev\":9999,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0204.png?v=31d988f513\"}",
+      "ttsDescription": "Neutro Comum",
+      "imagePath": "cards/0204.png",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0204.png?v=31d988f513",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0204.png?v=31d988f513",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0204.png?v=31d988f513",
+      "version": 1,
+      "fileHash": "31d988f5130ff99c9348d6263df818f670e55a1cf34bc87c9bec4eb81ca0df5c",
+      "gitBlobSha": "b475800bab2fa25ad22b642ec4117b95be042599",
+      "cardContentHash": "3a1d3e1ba650110ad3f010b4ba0217544d2f96f51d5373fa37009f7a7e3f1e1c",
+      "layoutMode": "full-art",
+      "decksheet": {
+        "universe": "Yu-Gi-Oh!",
+        "sheetName": "ACB_Yu-Gi-Oh!_Decksheet",
+        "columns": 5,
+        "rows": 2,
+        "slotIndex": 1,
+        "row": 0,
+        "col": 1,
+        "cardIdInDeck": 101,
+        "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
+      },
+      "updatedAt": "2026-11-29T18:05:52.127Z"
     }
   ],
   "byStableId": {
@@ -28609,75 +28820,6 @@
       },
       "updatedAt": "2026-10-28T15:14:10.408Z"
     },
-    "0179_po": {
-      "stableId": "0179_po",
-      "originalId": "acb_card_179_po",
-      "cardNumber": "No. 179 [Po]",
-      "name": "GON",
-      "subtitle": "Unleashed Potential (Po)",
-      "fullName": "Gon, Unleashed Potential (Po)",
-      "cardType": "Character",
-      "rarity": "Gold",
-      "cost": 5,
-      "universe": "Hunter x Hunter",
-      "primaryElement": "Fighter",
-      "weaknesses": [],
-      "strengths": [],
-      "neutrals": [],
-      "hp": 4300,
-      "atk": 1500,
-      "ev": 5,
-      "characterType": "Human",
-      "keywords": [
-        "Sniper",
-        "Nen Master"
-      ],
-      "tournamentAbilities": [
-        {
-          "id": "tab_1793157956713_8lqom",
-          "name": "Advanced Nen",
-          "trigger": "DEFEND",
-          "phase": "TOURNAMENT",
-          "description": "Generate 1 Energy. When you play this card, choose one stance for the round: [Ko], [Ken], or [Shu]. [Ko]: Attack: All opponents discard 2 cards at random; you cannot use Defend abilities until the start of your next turn. [Ken]: Defend: Negate an opponent's Attack keyword targeting you; discard this card from your hand to generate 1 Energy. [Shu]: Target 1 card in your hand; it gains Retain (1) this turn.",
-          "icon": "shield-check"
-        }
-      ],
-      "battleAbilities": [
-        {
-          "id": "bab_1793157956713_nxsa4",
-          "name": "Jajanken: Po",
-          "trigger": "NEN",
-          "phase": "BATTLE",
-          "description": "Once per game: [Po ✋] - This character's next attack can target any character in the opponent's Reserve line. Nen 6: Recharge this character's (Active) skill.",
-          "icon": "orbit"
-        }
-      ],
-      "flavorText": "“Emitting nen into an explosive ranged blast... Jajanken: Po!”",
-      "setNumber": "SET: HUNTER_X_H 01",
-      "gmNotes": "{\"id\":\"acb_card_179_po\",\"stableId\":\"0179_po\",\"name\":\"Gon, Unleashed Potential (Po)\",\"hp\":4300,\"atk\":1500,\"ev\":5,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0179_po.png?v=4d3effa27d\"}",
-      "ttsDescription": "Lutador Ouro",
-      "imagePath": "cards/0179_po.png",
-      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0179_po.png?v=4d3effa27d",
-      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0179_po.png?v=4d3effa27d",
-      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0179_po.png?v=4d3effa27d",
-      "version": 1,
-      "fileHash": "4d3effa27d4b5055d5320ae9cd29f2d36038db644807ccd1b64a25b2b9699b2c",
-      "gitBlobSha": "aef414627cfe142ab2240e8a51d976dd93eef859",
-      "cardContentHash": "c1d8d15ceb6a40fba8cd27e3d1cec004c1fe8336d7906084cd6a5fd5712cadd5",
-      "layoutMode": "full-art",
-      "decksheet": {
-        "universe": "Hunter x Hunter",
-        "sheetName": "ACB_Hunter_x_Hunter_FullArt_Deck",
-        "columns": 7,
-        "rows": 4,
-        "slotIndex": 3,
-        "row": 0,
-        "col": 3,
-        "cardIdInDeck": 103,
-        "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
-      },
-      "updatedAt": "2026-10-28T15:14:09.647Z"
-    },
     "0179_chi": {
       "stableId": "0179_chi",
       "originalId": "acb_card_179_chi",
@@ -28746,6 +28888,75 @@
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
       "updatedAt": "2026-10-28T15:14:12.208Z"
+    },
+    "0179_po": {
+      "stableId": "0179_po",
+      "originalId": "acb_card_179_po",
+      "cardNumber": "No. 179 [Po]",
+      "name": "GON",
+      "subtitle": "Unleashed Potential (Po)",
+      "fullName": "Gon, Unleashed Potential (Po)",
+      "cardType": "Character",
+      "rarity": "Gold",
+      "cost": 5,
+      "universe": "Hunter x Hunter",
+      "primaryElement": "Fighter",
+      "weaknesses": [],
+      "strengths": [],
+      "neutrals": [],
+      "hp": 4300,
+      "atk": 1500,
+      "ev": 5,
+      "characterType": "Human",
+      "keywords": [
+        "Sniper",
+        "Nen Master"
+      ],
+      "tournamentAbilities": [
+        {
+          "id": "tab_1793157956713_8lqom",
+          "name": "Advanced Nen",
+          "trigger": "DEFEND",
+          "phase": "TOURNAMENT",
+          "description": "Generate 1 Energy. When you play this card, choose one stance for the round: [Ko], [Ken], or [Shu]. [Ko]: Attack: All opponents discard 2 cards at random; you cannot use Defend abilities until the start of your next turn. [Ken]: Defend: Negate an opponent's Attack keyword targeting you; discard this card from your hand to generate 1 Energy. [Shu]: Target 1 card in your hand; it gains Retain (1) this turn.",
+          "icon": "shield-check"
+        }
+      ],
+      "battleAbilities": [
+        {
+          "id": "bab_1793157956713_nxsa4",
+          "name": "Jajanken: Po",
+          "trigger": "NEN",
+          "phase": "BATTLE",
+          "description": "Once per game: [Po ✋] - This character's next attack can target any character in the opponent's Reserve line. Nen 6: Recharge this character's (Active) skill.",
+          "icon": "orbit"
+        }
+      ],
+      "flavorText": "“Emitting nen into an explosive ranged blast... Jajanken: Po!”",
+      "setNumber": "SET: HUNTER_X_H 01",
+      "gmNotes": "{\"id\":\"acb_card_179_po\",\"stableId\":\"0179_po\",\"name\":\"Gon, Unleashed Potential (Po)\",\"hp\":4300,\"atk\":1500,\"ev\":5,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0179_po.png?v=4d3effa27d\"}",
+      "ttsDescription": "Lutador Ouro",
+      "imagePath": "cards/0179_po.png",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0179_po.png?v=4d3effa27d",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0179_po.png?v=4d3effa27d",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0179_po.png?v=4d3effa27d",
+      "version": 1,
+      "fileHash": "4d3effa27d4b5055d5320ae9cd29f2d36038db644807ccd1b64a25b2b9699b2c",
+      "gitBlobSha": "aef414627cfe142ab2240e8a51d976dd93eef859",
+      "cardContentHash": "c1d8d15ceb6a40fba8cd27e3d1cec004c1fe8336d7906084cd6a5fd5712cadd5",
+      "layoutMode": "full-art",
+      "decksheet": {
+        "universe": "Hunter x Hunter",
+        "sheetName": "ACB_Hunter_x_Hunter_FullArt_Deck",
+        "columns": 7,
+        "rows": 4,
+        "slotIndex": 3,
+        "row": 0,
+        "col": 3,
+        "cardIdInDeck": 103,
+        "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
+      },
+      "updatedAt": "2026-10-28T15:14:09.647Z"
     },
     "0180": {
       "stableId": "0180",
@@ -30321,6 +30532,217 @@
         "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
       },
       "updatedAt": "2026-10-28T15:14:18.345Z"
+    },
+    "0202": {
+      "stableId": "0202",
+      "originalId": "acb_card_202",
+      "cardNumber": "No. 202",
+      "name": "ANONYMOUS HERO",
+      "subtitle": "The Grunt",
+      "fullName": "Anonymous Hero, The Grunt",
+      "cardType": "Character",
+      "rarity": "Common",
+      "cost": 0,
+      "universe": "ACB Base",
+      "primaryElement": "Neutral",
+      "weaknesses": [],
+      "strengths": [],
+      "neutrals": [],
+      "hp": 500,
+      "atk": 100,
+      "ev": 1,
+      "characterType": "None",
+      "keywords": [
+        "Starter",
+        "Energy"
+      ],
+      "tournamentAbilities": [
+        {
+          "id": "tab_1795975380124_4qi3h",
+          "name": "Basic Effort",
+          "trigger": "AUTO",
+          "phase": "TOURNAMENT",
+          "description": "Generate 1 Energy.",
+          "icon": "zap"
+        }
+      ],
+      "battleAbilities": [
+        {
+          "id": "bab_1795975380124_w37st",
+          "name": "No Ability",
+          "trigger": "ACTIVE",
+          "phase": "BATTLE",
+          "description": "Nothing.",
+          "icon": "swords"
+        }
+      ],
+      "flavorText": "“No famous name, no flashy powers—just raw grit stepping onto the battlefront where every legend begins.”",
+      "setNumber": "SET: ACB_BASE 01",
+      "gmNotes": "{\"id\":\"acb_card_202\",\"stableId\":\"0202\",\"name\":\"Anonymous Hero, The Grunt\",\"hp\":500,\"atk\":100,\"ev\":1,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0202.png?v=67243ed36a\"}",
+      "ttsDescription": "Neutro Comum",
+      "imagePath": "cards/0202.png",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0202.png?v=67243ed36a",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0202.png?v=67243ed36a",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0202.png?v=67243ed36a",
+      "version": 1,
+      "fileHash": "67243ed36a31e64de7bb267d4bd4f6ec9bf1ce7f41df70c1bfac67190492abee",
+      "gitBlobSha": "44859919f7867957482e9ffa089bb0b102e11ddf",
+      "cardContentHash": "151cb8a6210e66a892551092c67e3c6542a8dcb1f3d6044c6a689b4b7f234b30",
+      "layoutMode": "full-art",
+      "decksheet": {
+        "universe": "Yu-Gi-Oh!",
+        "sheetName": "ACB_Yu-Gi-Oh!_Decksheet",
+        "columns": 5,
+        "rows": 2,
+        "slotIndex": 0,
+        "row": 0,
+        "col": 0,
+        "cardIdInDeck": 100,
+        "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
+      },
+      "updatedAt": "2026-11-29T18:05:48.751Z"
+    },
+    "0203": {
+      "stableId": "0203",
+      "originalId": "acb_card_203",
+      "cardNumber": "No. 203",
+      "name": "RESIDUAL ENERGY",
+      "subtitle": "Event Card",
+      "fullName": "Residual Energy, Event Card",
+      "cardType": "Support",
+      "supportSubtype": "Event",
+      "rarity": "Special",
+      "cost": 0,
+      "universe": "ACB Base",
+      "primaryElement": "Neutral",
+      "weaknesses": [],
+      "strengths": [],
+      "neutrals": [],
+      "hp": 0,
+      "atk": 0,
+      "ev": 0,
+      "characterType": "Human",
+      "keywords": [
+        "Starter",
+        "Healer",
+        "Event"
+      ],
+      "tournamentAbilities": [
+        {
+          "id": "tab_1795975380124_wp5ti",
+          "name": "Inert",
+          "trigger": "AUTO",
+          "phase": "TOURNAMENT",
+          "description": "This card does not generate Energy.",
+          "icon": "zap"
+        }
+      ],
+      "battleAbilities": [
+        {
+          "id": "bab_1795975380124_jwd0t",
+          "name": "Energy Recover",
+          "trigger": "ACTIVE",
+          "phase": "BATTLE",
+          "description": "Heal 100 HP.",
+          "icon": "swords"
+        }
+      ],
+      "flavorText": "“Faint sparks left behind on the empty asphalt after a fierce clash. Too weak to recruit, yet just enough to keep fighting.”",
+      "setNumber": "SET: ACB_BASE 01",
+      "gmNotes": "{\"id\":\"acb_card_203\",\"stableId\":\"0203\",\"name\":\"Residual Energy, Event Card\",\"hp\":0,\"atk\":0,\"ev\":0,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0203.png?v=a7dc7e0d5e\"}",
+      "ttsDescription": "Suporte Event",
+      "imagePath": "cards/0203.png",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0203.png?v=a7dc7e0d5e",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0203.png?v=a7dc7e0d5e",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0203.png?v=a7dc7e0d5e",
+      "version": 1,
+      "fileHash": "a7dc7e0d5ee5f5a6604a2057eea9f39752a8cd9f77752e48aad2c924b72b5e54",
+      "gitBlobSha": "b6f312f509af01569ed5a8c4d31808b58a3db2d7",
+      "cardContentHash": "a3e48527e4c3e99aec5abb977f3ca487b80e902335a2336e7f1990b69c523904",
+      "layoutMode": "full-art",
+      "decksheet": {
+        "universe": "Yu-Gi-Oh!",
+        "sheetName": "ACB_Yu-Gi-Oh!_Decksheet",
+        "columns": 5,
+        "rows": 2,
+        "slotIndex": 2,
+        "row": 0,
+        "col": 2,
+        "cardIdInDeck": 102,
+        "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
+      },
+      "updatedAt": "2026-11-29T18:05:55.727Z"
+    },
+    "0204": {
+      "stableId": "0204",
+      "originalId": "acb_card_204",
+      "cardNumber": "No. 204",
+      "name": "ACB ASSOCIATE",
+      "subtitle": "Totally Not Suspect Card Trader",
+      "fullName": "Acb Associate, Totally Not Suspect Card Trader",
+      "cardType": "Character",
+      "rarity": "Common",
+      "cost": 3,
+      "universe": "ACB Base",
+      "primaryElement": "Neutral",
+      "weaknesses": [],
+      "strengths": [],
+      "neutrals": [],
+      "hp": 9999,
+      "atk": 9999,
+      "ev": 9999,
+      "characterType": "Trader",
+      "keywords": [
+        "Starter",
+        "Energy Battery",
+        "Card Draw",
+        "Sacrifice"
+      ],
+      "tournamentAbilities": [
+        {
+          "id": "tab_1795975380124_i2qus",
+          "name": "Would You Make That Deal?",
+          "trigger": "AUTO",
+          "phase": "TOURNAMENT",
+          "description": "Generate 2 Energy and draw a card. Remove this card at the end of the round that it was played. This card cannot be used to recruit Boss rarity characters.",
+          "icon": "sparkles"
+        }
+      ],
+      "battleAbilities": [
+        {
+          "id": "bab_1795975380124_lm7xn",
+          "name": "I Would Make That Deal!",
+          "trigger": "PASSIVE",
+          "phase": "BATTLE",
+          "description": "This card cannot be used in Tournaments, nor in Team Assembly.",
+          "icon": "book-open"
+        }
+      ],
+      "flavorText": "“A crisp suit, dark shades, and a pocket full of rare cards. Don’t ask where he got them—just take the deal before he vanishes.”",
+      "setNumber": "SET: ACB_BASE 01",
+      "gmNotes": "{\"id\":\"acb_card_204\",\"stableId\":\"0204\",\"name\":\"Acb Associate, Totally Not Suspect Card Trader\",\"hp\":9999,\"atk\":9999,\"ev\":9999,\"imageUrl\":\"https://edorapsoficial-alt.github.io/acb-card-assets/cards/0204.png?v=31d988f513\"}",
+      "ttsDescription": "Neutro Comum",
+      "imagePath": "cards/0204.png",
+      "publicUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0204.png?v=31d988f513",
+      "pagesUrl": "https://edorapsoficial-alt.github.io/acb-card-assets/cards/0204.png?v=31d988f513",
+      "rawUrl": "https://raw.githubusercontent.com/edorapsoficial-alt/acb-card-assets/main/cards/0204.png?v=31d988f513",
+      "version": 1,
+      "fileHash": "31d988f5130ff99c9348d6263df818f670e55a1cf34bc87c9bec4eb81ca0df5c",
+      "gitBlobSha": "b475800bab2fa25ad22b642ec4117b95be042599",
+      "cardContentHash": "3a1d3e1ba650110ad3f010b4ba0217544d2f96f51d5373fa37009f7a7e3f1e1c",
+      "layoutMode": "full-art",
+      "decksheet": {
+        "universe": "Yu-Gi-Oh!",
+        "sheetName": "ACB_Yu-Gi-Oh!_Decksheet",
+        "columns": 5,
+        "rows": 2,
+        "slotIndex": 1,
+        "row": 0,
+        "col": 1,
+        "cardIdInDeck": 101,
+        "backUrl": "https://steamusercontent-a.akamaihd.net/ugc/9902490616982853380/62B80402DC90876D8E5D050F24D76CB27F46BAC1/"
+      },
+      "updatedAt": "2026-11-29T18:05:52.127Z"
     }
   },
   "byOriginalId": {
@@ -30503,8 +30925,8 @@
     "acb_card_177": "0177",
     "acb_card_178": "0178",
     "acb_card_179": "0179",
-    "acb_card_179_po": "0179_po",
     "acb_card_179_chi": "0179_chi",
+    "acb_card_179_po": "0179_po",
     "acb_card_180": "0180",
     "acb_card_181": "0181",
     "acb_card_182": "0182",
@@ -30526,7 +30948,10 @@
     "acb_card_198": "0198",
     "acb_card_199": "0199",
     "acb_card_200": "0200",
-    "acb_card_201": "0201"
+    "acb_card_201": "0201",
+    "acb_card_202": "0202",
+    "acb_card_203": "0203",
+    "acb_card_204": "0204"
   },
   "byCardNumber": {
     "No. 001": "0001",
@@ -30708,8 +31133,8 @@
     "No. 177": "0177",
     "No. 178": "0178",
     "No. 179 [Gu]": "0179",
-    "No. 179 [Po]": "0179_po",
     "No. 179 [Chi]": "0179_chi",
+    "No. 179 [Po]": "0179_po",
     "No. 180": "0180",
     "No. 181": "0181",
     "No. 182": "0182",
@@ -30731,6 +31156,9 @@
     "No. 198": "0198",
     "No. 199": "0199",
     "No. 200": "0200",
-    "No. 201": "0201"
+    "No. 201": "0201",
+    "No. 202": "0202",
+    "No. 203": "0203",
+    "No. 204": "0204"
   }
 }
